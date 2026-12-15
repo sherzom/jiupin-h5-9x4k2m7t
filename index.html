@@ -73,7 +73,7 @@
 
   /* ===== 操作系统标签 ===== */
   .os-pill { font-size: 8.5px; font-weight: 700; border-radius: 4px; padding: 1px 5px; white-space: nowrap; flex-shrink: 0; margin-left: 2px; }
-  .os-mini { font-size: 7.5px; font-weight: 600; border-radius: 3px; padding: 1px 4px; margin-left: 6px; white-space: nowrap; flex-shrink: 0; }
+  .os-mini { font-size: 7.5px; font-weight: 600; border-radius: 3px; padding: 1px 4px; margin-left: auto; white-space: nowrap; flex-shrink: 0; border: 1px solid rgba(0,0,0,.05); }
 
   /* ===== 文件行（可随屏高伸缩，封顶 25px） ===== */
   .frow { display: flex; align-items: center; gap: 5px; padding: 0px 1px; cursor: pointer; flex: 1 1 0; max-height: 25px; }
@@ -87,8 +87,8 @@
   .badge.xls { background: #E6F6E8; color: #3FA34D; }
   .badge.img { background: #EDE9FE; color: #7C3AED; }
   .frow-t { flex: 1; min-width: 0; }
-  .fname { display: flex; align-items: center; font-size: 9.5px; font-weight: 600; line-height: 1.1; min-width: 0; }
-  .fn-t { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .fname { display: flex; align-items: center; gap: 5px; font-size: 9.5px; font-weight: 600; line-height: 1.1; min-width: 0; }
+  .fn-t { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .fintro {
     font-size: 8px; color: #64748F; line-height: 1.05; white-space: nowrap;
     overflow: hidden; text-overflow: ellipsis;
